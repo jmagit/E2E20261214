@@ -3,7 +3,7 @@ import test, { expect } from '@playwright/test';
 
 test('Demo', async ({page}) => {
     // eslint-disable-next-line prefer-const
-    const t = 0
+    const t: number = 0
     await page.goto('http://localhost:8181/');
     await page.getByRole('button', { name: 'Hacer cálculos' }).click();
     await page.getByRole('link', { name: 'Compras' }).click();
