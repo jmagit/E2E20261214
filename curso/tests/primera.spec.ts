@@ -2,6 +2,10 @@ import { test, expect } from '@playwright/test';
 import casos from '../fixtures/opciones.json';
 // import { AppPage } from '../utils/app.page';
 
+// test.beforeEach('pagina por defecto', async ({ page }) => {
+//   await page.goto('http://localhost:8181/');
+// });
+
 test('primer ejemplo grabando una prueba', async ({ page }) => {
   await test.step('Paso 1: Ir a la pagina principal', async () => {
     await page.goto('/');
@@ -10,7 +14,7 @@ test('primer ejemplo grabando una prueba', async ({ page }) => {
 
   await test.step('Paso 2: Ir a la calulador', async () => {
     await page.getByRole('link', { name: 'Calculadora' }).click();
-    await expect(page.getByRole('heading')).toContainText('Calculadora');
+    await expect.soft(page.getByRole('heading')).toContainText('Calculadora');
   })
 
   // eslint-disable-next-line playwright/no-skipped-test
