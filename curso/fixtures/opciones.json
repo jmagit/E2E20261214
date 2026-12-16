@@ -2,5 +2,6 @@
     { "name": "Inicio", "title": "Entorno de pruebas Web4Testing" },
     { "name": "Compras", "title": "Compras" },
     { "name": "Contactos", "title": "Contactos" },
-    { "name": "Tareas", "title": "Lista de Tareas" }
+    { "name": "Tareas", "title": "Lista de Tareas" },
+    { "name": "Calculadora", "title": "Calculadora" }
 ]
