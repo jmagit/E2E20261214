@@ -19,7 +19,7 @@ test.describe('botones de la calculadora', () => {
 
     test('numéricos', async ({ page }) => {
         await test.step('dígitos', async () => {
-            await page.getByRole('button', { name: '9' }).click();
+            await page.getByRole('button', { name: '9' }).describe('botón 9').click();
             await page.getByRole('button', { name: '8' }).click();
             await page.getByRole('button', { name: '7' }).click();
             await page.getByRole('button', { name: '6' }).click();
@@ -29,7 +29,7 @@ test.describe('botones de la calculadora', () => {
             await page.getByRole('button', { name: '2' }).click();
             await page.getByRole('button', { name: '1' }).click();
             await page.getByRole('button', { name: '0' }).click();
-            await expect(pantalla).toContainText('9876543210');
+            await expect(pantalla, 'que la pantalla muestre 9876543210').toContainText('9876543210');
         });
 
         await test.step('coma decimal', async () => {
