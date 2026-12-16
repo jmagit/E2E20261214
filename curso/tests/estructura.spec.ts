@@ -5,7 +5,7 @@ test.describe('Ejemplo de que esta en edad laboral', () => {
     test.beforeEach(async ({ page, browser }, testInfo) => {
         test.info().annotations.push({ type: 'browser version', description: browser.version(), });
         console.log(`Running ${testInfo.title}`);
-        await page.goto('/calculadora');
+        await page.goto('http://localhost:8181/calculadora');
     });
 
     test.describe('Casos validos', () => {
