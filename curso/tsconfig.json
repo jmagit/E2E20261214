@@ -4,6 +4,7 @@
     "module": "commonjs",
     "esModuleInterop": true,
     "strict": true,
+    "strictNullChecks": true,
     "allowJs": false,
     "jsx": "react-jsx",
     "resolveJsonModule": true,
