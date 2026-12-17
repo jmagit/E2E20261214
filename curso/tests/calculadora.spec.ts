@@ -137,7 +137,7 @@ test.describe('Instantáneas de la calculadora', () => {
     test.describe('Con visual snapshot', () => {
         operaciones.forEach(async ({ operacion, nombre }) => {
             test(`visual snapshot ${nombre}`, async ({ page }) => {
-                await page.getByRole('button', { name: '2' }).click();
+                await page.getByRole('button', { name: '1' }).click();
                 await page.getByRole('button', { name: operacion }).click();
                 await expect(page).toHaveScreenshot();
             })

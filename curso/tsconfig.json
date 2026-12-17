@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "ES2024",
+    "module": "commonjs",
+    "esModuleInterop": true,
+    "strict": true,
+    "allowJs": false,
+    "jsx": "react-jsx",
+    "resolveJsonModule": true,
+    "noEmit": true,
+    "noImplicitOverride": false,
+    "useUnknownInCatchVariables": false,
+    "skipLibCheck": true,
+    "types": [
+      "node",
+      "node/globals"
+    ]
+  }
+}
