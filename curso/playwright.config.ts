@@ -36,7 +36,7 @@ export default defineConfig({
   projects: [
     {
       name: 'chromium',
-      use: { ...devices['Desktop Chrome'] },
+      use: { ...devices['Desktop Chrome'], locale: "en-US" },
     },
 
     {
@@ -47,6 +47,16 @@ export default defineConfig({
     {
       name: 'webkit',
       use: { ...devices['Desktop Safari'] },
+    },
+    {
+      name: 'chromium-mobile',
+      // dependencies: ['setup'],
+      use: { ...devices['Desktop Chrome'], 
+        locale: 'en-US', 
+        permissions: ['geolocation', 'notifications'], 
+        geolocation: { longitude: 12.492507, latitude: 41.889938 },
+        viewport: { width: 360, height: 640, },
+        },
     },
 
     /* Test against mobile viewports. */
