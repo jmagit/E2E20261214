@@ -2,6 +2,9 @@ import { expect, type Locator, type Page } from '@playwright/test';
 // import usuarios from '../playwright/.auth/usuarios.json';
 import { ContactosPage } from './contactos.page';
 
+/**
+ * Modelo de la pagina principal
+ */
 export class AppPage {
   readonly opciones = [
     { name: 'Inicio', title: 'Entorno de pruebas Web4Testing' },
@@ -71,6 +74,12 @@ export class AppPage {
     await this.navega(3);
     return new ContactosPage(this.page)
   }
+
+  // async creaContacto() {
+  //   (await this.gotoContactos()).nuevo().;
+  //   return new ContactosPage(this.page)
+  // }
+
 
   async gotoNavegador() {
     await this.navega(4);

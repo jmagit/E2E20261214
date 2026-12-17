@@ -1,5 +1,5 @@
 import { Locator, Page } from '@playwright/test';
-import { Dialog } from './helpers';
+import { Dialog } from '../helpers';
 
 export class ContactosPage {
   readonly btnNuevo: Locator;

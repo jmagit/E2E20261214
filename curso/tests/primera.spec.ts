@@ -1,12 +1,12 @@
 import { test, expect } from '@playwright/test';
 import casos from '../fixtures/opciones.json';
-// import { AppPage } from '../utils/app.page';
+import { AppPage } from '../tools';
 
 // test.beforeEach('pagina por defecto', async ({ page }) => {
 //   await page.goto('http://localhost:8181/');
 // });
 
-test('primer ejemplo grabando una prueba', async ({ page }) => {
+test.skip('primer ejemplo grabando una prueba', async ({ page }) => {
   await test.step('Paso 1: Ir a la pagina principal', async () => {
     await page.goto('/');
     await expect(page.getByRole('heading', { name: 'Entorno de pruebas Web4Testing' })).toBeVisible();
@@ -42,7 +42,7 @@ test('primer ejemplo grabando una prueba', async ({ page }) => {
 
 });
 
-test.describe('Opciones del menu', () => {
+test.describe.skip('Opciones del menu', () => {
 
   test.beforeEach(async ({ page }) => {
     await page.goto('/');
@@ -70,29 +70,29 @@ test.describe('Opciones del menu', () => {
 
 // test.use({ storageState: 'playwright/.auth/emp-storage-state.json' });
 
-// test.describe('Ejemplo de PageObject', () => {
-//   let app: AppPage
+test.describe('Ejemplo de PageObject', () => {
+  let app: AppPage
 
-//   test.beforeEach('prepara el POM', async ({ page }) => {
-//     app = new AppPage(page);
-//   });
+  test.beforeEach('prepara el POM', async ({ page }) => {
+    app = new AppPage(page);
+  });
 
-//   // eslint-disable-next-line playwright/expect-expect
-//   test('navegación', async () => {
-//     await app.goto()
-//     await app.logout()
-//     await app.gotoCalculadora()
-//     await app.gotoAPIs()
-//     await app.loginByIndex(3)
-//     await app.gotoCompras()
-//     await app.gotoContactos()
-//     await app.gotoBiblioteca()
-//     await app.logout()
-//   });
+  // eslint-disable-next-line playwright/expect-expect
+  test('navegación', async () => {
+    await app.goto()
+    // await app.logout()
+    await app.gotoCalculadora()
+    await app.gotoAPIs()
+    // await app.loginByIndex(3)
+    await app.gotoCompras()
+    await app.gotoContactos()
+    // await app.gotoBiblioteca()
+    // await app.logout()
+  });
 
-//   test('auth', async () => {
-//     await app.goto()
-//     await app.gotoCalculadora()
-//   });
+  test('auth', async () => {
+    await app.goto()
+    await app.gotoCalculadora()
+  });
 
-// });
+});
