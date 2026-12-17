@@ -29,7 +29,7 @@ test.describe('botones de la calculadora', () => {
             await page.getByRole('button', { name: '2' }).click();
             await page.getByRole('button', { name: '1' }).click();
             await page.getByRole('button', { name: '0' }).click();
-            await expect(pantalla, 'que la pantalla muestre 9876543210').toContainText('9876543210');
+            await expect(pantalla, 'valido que la pantalla muestre 9876543210').toContainText('9876543210');
         });
 
         await test.step('coma decimal', async () => {
@@ -126,7 +126,7 @@ test.describe('operaciones de la calculadora', () => {
 
 })
 
-test.describe.skip('Instantáneas de la calculadora', () => {
+test.describe('Instantáneas de la calculadora', () => {
     const operaciones = [
         { operacion: '+', nombre: 'sum', },
         { operacion: '-', nombre: 'rest', },
