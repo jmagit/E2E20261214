@@ -2,7 +2,7 @@ import { test as setup, expect, Dialog, PlaywrightTestArgs } from '@playwright/t
 import path from 'path';
 import usuarios from '../playwright/.auth/usuarios.json';
 
-const auth = (index: number) => async ({ page }: PlaywrightTestArgs) => {
+const authForm = (index: number) => async ({ page }: PlaywrightTestArgs) => {
     await page.goto('/');
     await page.getByRole('textbox', { name: 'Usuario' }).fill(usuarios[index].idUsuario);
     await page.getByRole('textbox', { name: 'Contraseña' }).fill(usuarios[index].password);
@@ -26,8 +26,8 @@ const authApi = (index: number) => async ({ request }: PlaywrightTestArgs) => {
     await request.storageState({ path: path.join(__dirname, `../playwright/.auth/${usuarios[index].filesufix}-api-storage-state.json`) });
 };
 
-setup('admin storage authenticate state', auth(1));
-setup('usr storage authenticate state', auth(1));
-setup('emp storage authenticate state', auth(3));
-setup('test storage authenticate state', auth(4));
+setup('admin storage authenticate state', authForm(1));
+setup('usr storage authenticate state', authForm(1));
+setup('emp storage authenticate state', authForm(3));
+setup('test storage authenticate state', authForm(4));
 setup('user storage authenticate state', authApi(2));

@@ -1,5 +1,5 @@
 import { Locator } from '@playwright/test';
-import { test, expect } from '../utils/auth.fixture';
+import { test, expect } from '../tools';
 
 let btnEnviar: Locator
 
