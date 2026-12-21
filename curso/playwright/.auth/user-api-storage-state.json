@@ -2,10 +2,10 @@
   "cookies": [
     {
       "name": "Authorization",
-      "value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c3JAZXhhbXBsZS5jb20iLCJyb2xlcyI6WyJVc3VhcmlvcyJdLCJpYXQiOjE3OTc4NDMzMzUsImV4cCI6MTc5Nzg0MzYzNSwiYXVkIjoiYXV0aG9yaXphdGlvbiIsImlzcyI6Ik1pY3Jvc2VydmljaW9zSldUIn0.lKLOomj7ysjviy4OLS8qiw3FSm8sFvbIScXxopjg-kBohKO1VMrwY5nh8nUSYqDYRFm5IM2edGTmSQpRHhShzEumiwDfwkbtzqbbDQg9xOxasGRXBmt4cKBXxtoZP20kbN_y3UuGldI3qZA-Im-rY1jBmi-hQuTkt2Tl5E6qXLs3Qvb3njVaA5kMbZUQAUZp_2IwZ9BrM99CIBWLm1f-_dulj8fc124QEQyw1XIHaW3M6JI2yEZhPSFJf0euZoRhHuGYJV__gXqrdQD2QOUC6CL5MNiBdpOma31YKqTy-3LHFmlX372hO7MxyM_UOyuXnxERoKoxhOFXAdetIImdHA",
+      "value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c3JAZXhhbXBsZS5jb20iLCJyb2xlcyI6WyJVc3VhcmlvcyJdLCJpYXQiOjE3OTc4NTgwMDksImV4cCI6MTc5Nzg1ODMwOSwiYXVkIjoiYXV0aG9yaXphdGlvbiIsImlzcyI6Ik1pY3Jvc2VydmljaW9zSldUIn0.gmkE5WwqX2LO3J0SMg2qMo_TdDCmL6y-fzVDou0xYr6-vvUvHHHTFMdAuD2FfJF2uzAU3XO0ZWljI3IErq1vwCVBLQB_nDfOkNxR7j3-O2ujaT7O8W-KPYaOAamSCbU7He_wj9nbCQ46pTgqwyLO1xA_EOQ57cjQlhcASJsWwvpK79FRagtF4Z7N0tYj9XIKEzf1JVZ8nbwJTebRQskWAQygfjJoOD0oCj74MQ799TuJT13USj3DF4zDbRbJiXgds8aKJuGbrrWX53jMQOLdyzkMD5fXJLOPg0oOm1ABawMBgu_266qeMcJPfC8zkWyKh0uNjXKa6vu5VUOq0lYMhg",
       "domain": "localhost",
       "path": "/",
-      "expires": 1797846935.129,
+      "expires": 1797861609.225,
       "httpOnly": true,
       "secure": false,
       "sameSite": "Lax"
