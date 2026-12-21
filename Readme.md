@@ -54,6 +54,9 @@ cd Web4Testing
 npm install
 npm start
 ```
+### Microsoft Artifact Registry
+
+- [Imagenes de Playwright](https://mcr.microsoft.com/en-us/catalog?search=playwright&type=partial)
 
 ## Documentación
 
