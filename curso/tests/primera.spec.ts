@@ -68,7 +68,7 @@ test.describe.skip('Opciones del menu', () => {
   });
 })
 
-// test.use({ storageState: 'playwright/.auth/emp-storage-state.json' });
+test.use({ storageState: 'playwright/.auth/emp-storage-state.json' });
 
 test.describe('Ejemplo de PageObject', () => {
   let app: AppPage

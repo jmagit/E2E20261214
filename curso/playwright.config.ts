@@ -39,6 +39,7 @@ export default defineConfig({
     {
       name: 'chromium',
       use: { ...devices['Desktop Chrome'], locale: "en-US" },
+      dependencies: ['setup'],
     },
 
     {

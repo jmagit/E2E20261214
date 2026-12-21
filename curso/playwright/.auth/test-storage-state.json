@@ -1,0 +1,25 @@
+{
+  "cookies": [
+    {
+      "name": "Authorization",
+      "value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0ZXN0QGV4YW1wbGUuY29tIiwicm9sZXMiOlsiVXN1YXJpb3MiLCJFbXBsZWFkb3MiLCJBZG1pbmlzdHJhZG9yZXMiXSwiaWF0IjoxNzk3ODQzMzM0LCJleHAiOjE3OTc4NDM2MzQsImF1ZCI6ImF1dGhvcml6YXRpb24iLCJpc3MiOiJNaWNyb3NlcnZpY2lvc0pXVCJ9.eBKh1Rp4xPSIoMQoKYCEN5bpKMzPYKeoLRzobBKZN8X-3nWu7xsmYdL_1G1eGgGfm9smdvhbTh8aWqB9PJtrHYmM5H6wBLC-JVg95id0-nwuKLfLllgySaGT2yiF9GHpsMAGBnbSluh6z-X5Kb5V8q-M3Uf11HvEnSZ55RPaLc6S7_Emb-Dy6bqKzT6oexSsM417iU3w0jfYtIUdwC-dGJtdsCCv4d6vXV3Hu76ZZ3cqK5FabP0LVqjjxaFaQ91Sy47wBtZi-fz5_QvrpiVdYeQZLPXnk0bTjCt8VYfFiwcLNsFFlWGQjalVLDHrsOCGes6E28KhKETWirpwg7l4tw",
+      "domain": "localhost",
+      "path": "/",
+      "expires": 1797846934.690545,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "http://localhost:8181",
+      "localStorage": [
+        {
+          "name": "AuthService",
+          "value": "{\"isAuth\":true,\"authToken\":\"\",\"name\":\"Tester\",\"roles\":[\"Usuarios\",\"Empleados\",\"Administradores\"]}"
+        }
+      ]
+    }
+  ]
+}
